@@ -7,22 +7,38 @@ Under the hood
 
 Examples
 ```
-        // For simple passthroughs we can use method reference syntax...
-        // ...to reference an instance method of an object
-        numbers.forEach(System.out::println);
+// For simple passthroughs we can use method reference syntax...
+// ...to reference an instance method of an object
+numbers.forEach(System.out::println);
 
-        // ...to reference a static method of an object
-        numbers.stream()
-            // map(e -> String.valueOf(e))
-            .map(String::valueOf)
-            .forEach(System.out::println);
+// ...to reference a static method of an object
+numbers.stream()
+    // map(e -> String.valueOf(e))
+    .map(String::valueOf)
+    .forEach(System.out::println);
 
-        // ...to reference the parameter as a target of a method
-        numbers.stream()
-            .map(e -> String.valueOf(e))
-            // .map(e -> e.toString())
-            .map(String::toString)
-            .forEach(System.out::println);
+// ...to reference the parameter as a target of a method
+numbers.stream()
+    .map(e -> String.valueOf(e))
+    // .map(e -> e.toString())
+    .map(String::toString)
+    .forEach(System.out::println);
+
+// Multiple arguments
+System.out.println(
+    numbers.stream()
+        // .reduce(0, (total, e) -> Integer.sum(total, e));
+        .reduce(0, Integer::sum)
+);
+
+System.out.println(result);
+
+System.out.println(
+    numbers.stream()
+        .map(String::valueOf)
+        // .reduce("", (carry, str) -> carry.concat(str))
+        .reduce("", String::concat)
+);
 ```
 
 ## Reading
