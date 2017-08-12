@@ -41,5 +41,9 @@ System.out.println(
 );
 ```
 
+# Streams
+
+* Streams have four characteristics: sized, ordered, distinct, sorted
+
 ## Reading
 * [The Java Tutorials - Lambda Expressions](http://docs.oracle.com/javase/tutorial/java/javaOO/lambdaexpressions.html)
