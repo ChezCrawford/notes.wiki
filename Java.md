@@ -46,7 +46,8 @@ System.out.println(
 * Streams have four characteristics: sized, ordered, distinct, sorted
 
 # Dates and Times
-One way to get a UTC time: `LocalDateTime.now(ZoneOffset.UTC);`
+One way to get a UTC time: `LocalDateTime.now(ZoneOffset.UTC)`
+Best way to always deal with UTC times: `Instant.now()`
 
 ## Reading
 * [The Java Tutorials - Lambda Expressions](http://docs.oracle.com/javase/tutorial/java/javaOO/lambdaexpressions.html)
