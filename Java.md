@@ -49,5 +49,9 @@ System.out.println(
 * One way to get a UTC time: `LocalDateTime.now(ZoneOffset.UTC)`
 * Best way to always deal with UTC times: `Instant.now()`
 
+# JDK Tools
+## javap
+Java class file disassembler.  Use commands such as `javap -c className` to view bytecode, etc.
+
 ## Reading
 * [The Java Tutorials - Lambda Expressions](http://docs.oracle.com/javase/tutorial/java/javaOO/lambdaexpressions.html)
