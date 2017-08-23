@@ -48,6 +48,7 @@ System.out.println(
 # Dates and Times
 * One way to get a UTC time: `LocalDateTime.now(ZoneOffset.UTC)`
 * Best way to always deal with UTC times: `Instant.now()`
+* Save Java `Instant` to a database via JDBC: `LocalDateTime.ofInstant(instant, ZoneOffset.UTC)`
 
 # JDK Tools
 ## javap
