@@ -50,6 +50,9 @@ System.out.println(
 * Best way to always deal with UTC times: `Instant.now()`
 * Save Java `Instant` to a database via JDBC: `LocalDateTime.ofInstant(instant, ZoneOffset.UTC)`
 
+# Concurrency
+* https://docs.oracle.com/javase/tutorial/essential/concurrency/forkjoin.html
+
 # JDK Tools
 ## javap
 Java class file disassembler.  Use commands such as `javap -c className` to view bytecode, etc.
