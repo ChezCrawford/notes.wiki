@@ -53,6 +53,9 @@ System.out.println(
 # Concurrency
 * https://docs.oracle.com/javase/tutorial/essential/concurrency/forkjoin.html
 
+# JVM
+`-Xdebug -Xrunjdwp:transport=dt_socket,server=y,suspend=n,address=5005`
+
 # JDK Tools
 ## javap
 Java class file disassembler.  Use commands such as `javap -c className` to view bytecode, etc.
