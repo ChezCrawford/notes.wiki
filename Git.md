@@ -5,6 +5,8 @@ Calculating Ahead / Behind: `git rev-list --left-right dev/dm-stbl...dev/dm/new-
 
 "Put everything between `development` and `feature` onto `master`": `git rebase --onto master development feature`
 
+Delete branches with remote references that no longer exist: `git branch -vv | grep ': gone]' | awk '{print $1}' | xargs git branch -d`
+
 ## Tools
 
 * Manage multiple Git repositories: https://github.com/mixu/gr
