@@ -62,3 +62,6 @@ Java class file disassembler.  Use commands such as `javap -c className` to view
 
 ## Reading
 * [The Java Tutorials - Lambda Expressions](http://docs.oracle.com/javase/tutorial/java/javaOO/lambdaexpressions.html)
+
+## References
+* https://github.com/akullpp/awesome-java
