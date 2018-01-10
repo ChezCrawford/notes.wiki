@@ -56,6 +56,12 @@ System.out.println(
 # JVM
 `-Xdebug -Xrunjdwp:transport=dt_socket,server=y,suspend=n,address=5005`
 
+# Maven
+Show the dependency tree for a project:
+`./mvnw dependency:tree`
+
+More info: https://maven.apache.org/plugins/maven-dependency-plugin/examples/filtering-the-dependency-tree.html
+
 # JDK Tools
 ## javap
 Java class file disassembler.  Use commands such as `javap -c className` to view bytecode, etc.
