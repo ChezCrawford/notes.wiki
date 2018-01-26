@@ -10,3 +10,9 @@ Two phases:
 
 ### Debugging
 * https://docs.spring.io/spring-boot/docs/current/reference/htmlsingle/#howto-troubleshoot-auto-configuration
+
+## Caches
+Getting started in Boot: `@EnableCaching` / `@Cacheable`
+
+* https://docs.spring.io/spring-boot/docs/current/reference/html/boot-features-caching.html
+* https://github.com/ben-manes/caffeine/
