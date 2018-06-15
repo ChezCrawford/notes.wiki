@@ -24,4 +24,6 @@ for i in {1..1000}; do curl -s http://localhost:3000 > /dev/null; done
 Find Stuff
 ```
 find . -name "Dockerfile" -not -path "*/node_modules/*"
+
+grep -R --exclude-dir=node_modules 'some pattern' /path/to/search
 ```
