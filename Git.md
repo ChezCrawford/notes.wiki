@@ -7,7 +7,7 @@ Calculating Ahead / Behind: `git rev-list --left-right dev/dm-stbl...dev/dm/new-
 
 Delete branches with remote references that no longer exist: `git branch -vv | grep ': gone]' | awk '{print $1}' | xargs git branch -d`
 
-Stash a single file or path of files: `git stash push -m "config" path/to/file`
+Stash a single file or path of files: `git stash push -m "some message" path/to/file`
 
 
 ## Tools
