@@ -7,6 +7,9 @@ Calculating Ahead / Behind: `git rev-list --left-right dev/dm-stbl...dev/dm/new-
 
 Delete branches with remote references that no longer exist: `git branch -vv | grep ': gone]' | awk '{print $1}' | xargs git branch -d`
 
+Stash a single file or path of files: `git stash push -m "config" path/to/file`
+
+
 ## Tools
 
 * Manage multiple Git repositories: https://github.com/mixu/gr
