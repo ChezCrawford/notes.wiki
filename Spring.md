@@ -8,6 +8,9 @@ Two phases:
 * Auto configuration (detected with `@EnableAutoConfiguration`)
     * "Fills in the blanks"
 
+### MVC
+* Boolean query parameter: `@RequestParam(name = "custom", required = false, defaultValue = "false") boolean custom`
+
 ### Debugging
 * https://docs.spring.io/spring-boot/docs/current/reference/htmlsingle/#howto-troubleshoot-auto-configuration
 
