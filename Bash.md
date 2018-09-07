@@ -27,3 +27,12 @@ find . -name "Dockerfile" -not -path "*/node_modules/*"
 
 grep -R --exclude-dir=node_modules 'some pattern' /path/to/search
 ```
+
+Search but view surrounding lines
+```
+# Different before and after
+grep -B 3 -A 2 foo README.txt
+
+# Same number
+grep -C 3 foo README.txt
+```
