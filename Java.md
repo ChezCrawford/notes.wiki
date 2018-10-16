@@ -50,6 +50,9 @@ System.out.println(
 * Best way to always deal with UTC times: `Instant.now()`
 * Save Java `Instant` to a database via JDBC: `LocalDateTime.ofInstant(instant, ZoneOffset.UTC)`
 
+# Generics
+* _PECS_ "Producer Extends, Consumer Super"
+
 # Concurrency
 * https://docs.oracle.com/javase/tutorial/essential/concurrency/forkjoin.html
 
@@ -72,6 +75,7 @@ Java class file disassembler.  Use commands such as `javap -c className` to view
 
 ## Reading
 * [The Java Tutorials - Lambda Expressions](http://docs.oracle.com/javase/tutorial/java/javaOO/lambdaexpressions.html)
+* [NFJS - Really Learn Generics](https://nofluffjuststuff.com/magazine/2016/09/time_to_really_learn_generics_a_java_8_perspective)
 
 ## References
 * https://github.com/akullpp/awesome-java
