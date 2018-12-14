@@ -19,3 +19,8 @@ Getting started in Boot: `@EnableCaching` / `@Cacheable`
 
 * https://docs.spring.io/spring-boot/docs/current/reference/html/boot-features-caching.html
 * https://github.com/ben-manes/caffeine/
+
+## Transactions
+* @Transactional
+  * In proxy mode (which is the default), only external method calls coming in through the proxy are intercepted.
+  * The most derived location takes precedence when evaluating the transactional settings for a method.
