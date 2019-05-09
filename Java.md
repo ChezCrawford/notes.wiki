@@ -72,6 +72,9 @@ More info: https://maven.apache.org/plugins/maven-dependency-plugin/examples/fil
 # JDK Tools
 ## javap
 Java class file disassembler.  Use commands such as `javap -c className` to view bytecode, etc.
+## jar
+* View contents of jar: `jar tf app.jar`
+* Extract file from jar: `jar xf app.jar path/to/file`
 
 ## Reading
 * [The Java Tutorials - Lambda Expressions](http://docs.oracle.com/javase/tutorial/java/javaOO/lambdaexpressions.html)
