@@ -9,6 +9,7 @@ Delete branches with remote references that no longer exist: `git branch -vv | g
 
 Stash a single file or path of files: `git stash push -m "some message" path/to/file`
 
+Reset a branch to the corresponding remote branch: `git reset --hard @{u}`
 
 ## Tools
 
