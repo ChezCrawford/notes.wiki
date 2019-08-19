@@ -45,6 +45,23 @@ System.out.println(
 
 * Streams have four characteristics: sized, ordered, distinct, sorted
 
+## Annotations
+* Uses
+    * Information for compiler
+    * Compile-time processing
+    * Runtime processing
+
+* Annotations themselves do not change the behavior of a program
+
+* Have "types" (`@interface MyAnnotation`)
+
+* Can be applied to:
+    * Declarations
+    * _Use_ of types (e.g. `myString = (@NonNull String) str;`) (as-of Java8)
+
+* Annotations that apply to other annotations are called _meta-annotations_
+  * Examples: `@Retention`, `@Target`, `@Documented` etc.
+
 # Dates and Times
 * One way to get a UTC time: `LocalDateTime.now(ZoneOffset.UTC)`
 * Best way to always deal with UTC times: `Instant.now()`
