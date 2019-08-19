@@ -45,7 +45,7 @@ System.out.println(
 
 * Streams have four characteristics: sized, ordered, distinct, sorted
 
-## Annotations
+# Annotations
 * Uses
     * Information for compiler
     * Compile-time processing
