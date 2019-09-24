@@ -8,6 +8,9 @@ Two phases:
 * Auto configuration (detected with `@EnableAutoConfiguration`)
     * "Fills in the blanks"
 
+### Configuration
+* [Externalized Configuration Sequence](https://docs.spring.io/spring-boot/docs/current/reference/html/boot-features-external-config.html)
+
 ### MVC
 * Boolean query parameter: `@RequestParam(name = "custom", required = false, defaultValue = "false") boolean custom`
 
