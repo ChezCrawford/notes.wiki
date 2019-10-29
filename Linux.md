@@ -14,5 +14,16 @@
 * `SHR` - Amount of physical ram shared with other programs
 * `%MEM` - RSS / Total Physical Memory
 
+## Resource Limits
+### ulimit
+* refers to the per-user limitations for various resources.
+* “soft” ulimit is the limit that is actually enforced for a session or process, but any process can increase it up to “hard” ulimit maximum.
+* Not always reliable in modern systems.  May only affect processes started from a shell.
+
+### Per-Process Limits
+* `prlimit --pid=<pid>` OR `cat /proc/<pid>/limits`
+
+* Show top 25 file descriptor using processes: `lsof -n 2>/dev/null | awk '{print $1,$2}' | sort | uniq -c | sort -nr | head -25 | while read nr name pid ; do printf "%10d / %-10d %-15s (PID %5s)\n" $nr $(cat /proc/$pid/limits | grep 'open files' | awk '{print $5}') $name $pid; done`
+
 References
 * https://jvns.ca/blog/2016/12/03/how-much-memory-is-my-process-using-/
