@@ -27,3 +27,8 @@ Getting started in Boot: `@EnableCaching` / `@Cacheable`
 * @Transactional
   * In proxy mode (which is the default), only external method calls coming in through the proxy are intercepted.
   * The most derived location takes precedence when evaluating the transactional settings for a method.
+
+## Testing
+### Useful Links
+* https://github.com/testcontainers/testcontainers-spring-boot
+* https://www.testcontainers.org/
