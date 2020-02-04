@@ -86,6 +86,9 @@ More info: https://maven.apache.org/plugins/maven-dependency-plugin/examples/fil
 
 * Case insensitive enums: https://stackoverflow.com/questions/24157817/jackson-databind-enum-case-insensitive
 
+# Certificates
+* List trusted CA certificates in JRE: `keytool -list -cacerts -storepass changeit`
+
 # JDK Tools
 ## javap
 Java class file disassembler.  Use commands such as `javap -c className` to view bytecode, etc.
