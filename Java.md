@@ -89,6 +89,34 @@ More info: https://maven.apache.org/plugins/maven-dependency-plugin/examples/fil
 # Certificates
 * List trusted CA certificates in JRE: `keytool -list -cacerts -storepass changeit`
 
+The following snippet could be used to print loaded certificates:
+
+```java
+    public static void main(String[] args) throws Exception {
+        var trustManagerFactory = TrustManagerFactory.getInstance(TrustManagerFactory.getDefaultAlgorithm());
+        trustManagerFactory.init((KeyStore) null);
+
+        var x509Certificates = new ArrayList<X509Certificate>();
+        Arrays.asList(
+                trustManagerFactory.getTrustManagers()).stream().forEach(t -> {
+            x509Certificates.addAll(
+                    Arrays.asList(((X509TrustManager)t).getAcceptedIssuers())
+            );
+        });
+
+        x509Certificates.sort(Comparator.comparing(c -> c.getIssuerDN().toString()));
+
+        x509Certificates.forEach(c -> {
+            var issuer = c.getIssuerDN();
+            var validity = c.getNotAfter().toInstant();
+
+            System.out.println(issuer + " | " + validity);
+        });
+
+        System.out.println("Done");
+    }
+```
+
 # JDK Tools
 ## javap
 Java class file disassembler.  Use commands such as `javap -c className` to view bytecode, etc.
