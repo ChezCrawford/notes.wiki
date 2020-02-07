@@ -36,3 +36,6 @@ grep -B 3 -A 2 foo README.txt
 # Same number
 grep -C 3 foo README.txt
 ```
+
+# Useful Links
+* https://jvns.ca/blog/2017/03/26/bash-quirks/
