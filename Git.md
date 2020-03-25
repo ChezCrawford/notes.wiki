@@ -11,6 +11,8 @@ Stash a single file or path of files: `git stash push -m "some message" path/to/
 
 Reset a branch to the corresponding remote branch: `git reset --hard @{u}`
 
+Summary of changes: `git diff --stat <commit-ish> <commit-ish>`
+
 ## Tools
 
 * Manage multiple Git repositories: https://github.com/mixu/gr
