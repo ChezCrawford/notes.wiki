@@ -36,5 +36,16 @@ end) |> IO.inspect
 #    [5, 12, 13],
 ```
 
+Processes
+```elixir
+iex(3)> spawn Procs, :greeter, []
+#PID<0.121.0>
+iex(4)> pid = v(-1)
+#PID<0.121.0>
+iex(5)> send pid, "world"
+Hello "world"
+"world"
+```
+
 # Docs
 * [Underlying Regex Engine](http://erlang.org/doc/man/re.html#regexp_syntax)
