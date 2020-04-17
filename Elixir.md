@@ -38,14 +38,17 @@ end) |> IO.inspect
 
 Processes
 ```elixir
-iex(3)> spawn Procs, :greeter, []
-#PID<0.121.0>
-iex(4)> pid = v(-1)
-#PID<0.121.0>
-iex(5)> send pid, "world"
-Hello "world"
-"world"
+iex(12)> spawn Procs, :greeter, []
+#PID<0.142.0>
+iex(13)> pid = v(-1)
+#PID<0.142.0>
+iex(14)> send pid, "Hello"
+Hello "Hello"
+"Hello"
+iex(15)> send pid, "World"
+"World"
 ```
+* Messages sent to nonexistent processes are quietly thrown away.
 
 # Docs
 * [Underlying Regex Engine](http://erlang.org/doc/man/re.html#regexp_syntax)
