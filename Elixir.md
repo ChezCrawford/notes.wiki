@@ -50,5 +50,21 @@ iex(15)> send pid, "World"
 ```
 * Messages sent to nonexistent processes are quietly thrown away.
 
+```elixir
+iex(1)> pid = spawn_link Procs, :counter, [3]
+#PID<0.273.0>
+iex(2)> send pid, {:boom, :bad}
+** (EXIT from #PID<0.271.0>) shell process exited with reason: :bad
+
+Interactive Elixir (1.10.2) - press Ctrl+C to exit (type h() ENTER for help)
+iex(1)> pid = spawn_link Procs, :counter, [3]
+#PID<0.277.0>
+iex(2)> send pid, {:boom, :normal}
+{:boom, :normal}
+iex(3)>
+```
+* `spawn_link` to link the fate of the current process to the spawned process.
+* Non-normal process exit causes `iex` to restart
+
 # Docs
 * [Underlying Regex Engine](http://erlang.org/doc/man/re.html#regexp_syntax)
