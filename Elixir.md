@@ -63,7 +63,8 @@ iex(2)> send pid, {:boom, :normal}
 {:boom, :normal}
 iex(3)>
 ```
-* `spawn_link` to link the fate of the current process to the spawned process.
+* By default, processes fail independently of each other
+* `spawn_link` to link the fate of the current process to the spawned process
 * Non-normal process exit causes `iex` to restart
 
 # Docs
