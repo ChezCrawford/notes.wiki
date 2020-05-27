@@ -67,5 +67,10 @@ iex(3)>
 * `spawn_link` to link the fate of the current process to the spawned process
 * Non-normal process exit causes `iex` to restart
 
+## BEAM VM
+* Processes do not share memory, independently GC'd
+* Built for concurrency
+* Communication between Processes (Actors) happens via message passing
+
 # Docs
 * [Underlying Regex Engine](http://erlang.org/doc/man/re.html#regexp_syntax)
