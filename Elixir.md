@@ -72,5 +72,9 @@ iex(3)>
 * Built for concurrency
 * Communication between Processes (Actors) happens via message passing
 
+* JVM maps threads to OS threads and lets OS schedule them
+* BEAM scheduler starts a thread per CPU core and manages the work
+* Maintains a "run queue" for processes, allows each process to run a certain number of statements, until complete, or until blocked by IO
+
 # Docs
 * [Underlying Regex Engine](http://erlang.org/doc/man/re.html#regexp_syntax)
