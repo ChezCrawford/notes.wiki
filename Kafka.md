@@ -21,3 +21,6 @@
 ```
 ./kafka-run-class.sh kafka.tools.GetOffsetShell --broker-list localhost:9092 --topic my_topic --time -2
 ```
+
+# Additional Reading
+* https://github.com/wurstmeister/kafka-docker/wiki/Connectivity
