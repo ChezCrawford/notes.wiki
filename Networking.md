@@ -11,5 +11,16 @@ main      23279 charlie   10u  IPv6 0x8a81a6f6173ad9cb      0t0  TCP *:3000 (LIS
 sudo tcpdump -evvA ‘tcp port 1433’
 ```
 
+## dig
+* `dig [hostname]` - Returns any A record found within the queried hostname’s zone.
+* `dig [hostname] [record type]` - Returns the records of that type found within the queried hostname’s zone.
+* `dig [hostname] +short` - Provides a terse answer, usually just an IP address.
+* `dig @[nameserver address] [hostname]` - Queries the nameserver directly instead of your ISP’s resolver.
+* `dig [hostname] +trace` - Instructs dig to resolve the query from the root nameserver downwards and to report the results from each query step.
+* `dig -X [IP address]` - Reverse lookup for IP addresses.
+* `dig [hostname] any` - Returns all records for a hostname.
+
+
 # References
 * https://stackoverflow.com/questions/410616/increasing-the-maximum-number-of-tcp-ip-connections-in-linux/3923785#3923785
+* https://help.dyn.com/how-to-use-binds-dig-tool/
