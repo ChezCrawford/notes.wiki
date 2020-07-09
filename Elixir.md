@@ -67,6 +67,17 @@ iex(3)>
 * `spawn_link` to link the fate of the current process to the spawned process
 * Non-normal process exit causes `iex` to restart
 
+
+`flush()` can be used to flush and print all messages in the mailbox
+```elixir
+iex> send self(), :hello
+:hello
+iex> flush()
+:hello
+:ok
+
+```
+
 ## BEAM VM
 * Processes do not share memory, independently GC'd
 * Built for concurrency
