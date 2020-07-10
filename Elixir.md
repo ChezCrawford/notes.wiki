@@ -3,6 +3,20 @@
 * Abort multi-line command without exiting: `#iex:break`
 * `:observer.start()`
 
+## Applications, Processes, etc.
+Start single application
+```elixir
+iex> Application.start(:kv)
+:ok
+
+```
+
+Start an application and its dependencies
+```elixir
+iex> Application.ensure_all_started(:kv)
+{:ok, [:logger, :kv]}
+```
+
 ## Syntax
 Anonymous Functions
 ```elixir
