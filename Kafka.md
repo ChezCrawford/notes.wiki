@@ -23,4 +23,5 @@
 ```
 
 # Additional Reading
+* [The Kafka Protocol](https://cwiki.apache.org/confluence/display/KAFKA/A+Guide+To+The+Kafka+Protocol)
 * https://github.com/wurstmeister/kafka-docker/wiki/Connectivity
