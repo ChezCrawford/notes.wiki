@@ -9,6 +9,19 @@
 
 * Provides automatic load balancing of partitions and consumers in a group
 
+## Delivery Guarantees
+### Idempotence
+When enabled, same message sent by a producer will only be written to the log a single time
+
+### Transactions
+Atomic writes across multiple partitions
+
+Producers produce to topics using a new transactional API
+Consumers read from topics using an isolation level
+
+How
+Each batch of messages contain a sequence number which the broker uses to dedupe
+
 # Useful Commands
 ### Produce Messages with Keys
 ```
