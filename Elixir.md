@@ -17,6 +17,12 @@ iex> Application.ensure_all_started(:kv)
 {:ok, [:logger, :kv]}
 ```
 
+Sleep a process (mainly for testing)
+```elixir
+# https://hexdocs.pm/elixir/Process.html#sleep/1
+Process.sleep(2000)
+```
+
 ## Syntax
 Anonymous Functions
 ```elixir
