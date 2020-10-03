@@ -56,7 +56,13 @@ end) |> IO.inspect
 #    [5, 12, 13],
 ```
 
-Processes
+Unix Time
+```elixir
+iex(4)> System.os_time(:second)
+1601687572
+```
+
+### Processes
 ```elixir
 iex(12)> spawn Procs, :greeter, []
 #PID<0.142.0>
