@@ -28,6 +28,11 @@ find . -name "Dockerfile" -not -path "*/node_modules/*"
 grep -R --exclude-dir=node_modules 'some pattern' /path/to/search
 ```
 
+Truncate file
+```
+truncate -s 0 file.txt
+```
+
 Search but view surrounding lines
 ```
 # Different before and after
