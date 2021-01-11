@@ -20,6 +20,9 @@ sudo tcpdump -evvA ‘tcp port 1433’
 * `dig -X [IP address]` - Reverse lookup for IP addresses.
 * `dig [hostname] any` - Returns all records for a hostname.
 
+## TLS
+
+* `openssl x509 -text -noout -in certificate.crt` - View certificate
 
 # References
 * https://stackoverflow.com/questions/410616/increasing-the-maximum-number-of-tcp-ip-connections-in-linux/3923785#3923785
