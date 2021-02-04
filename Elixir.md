@@ -113,5 +113,10 @@ iex> flush()
 * BEAM scheduler starts a thread per CPU core and manages the work
 * Maintains a "run queue" for processes, allows each process to run a certain number of statements, until complete, or until blocked by IO
 
+## Hackney
+```
+:hackney_trace.enable(:max, :io)
+```
+
 # Docs
 * [Underlying Regex Engine](http://erlang.org/doc/man/re.html#regexp_syntax)
