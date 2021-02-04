@@ -23,7 +23,12 @@ sudo tcpdump -evvA ‘tcp port 1433’
 ## TLS
 
 * `openssl x509 -text -noout -in certificate.crt` - View certificate
+* `openssl s_client -host api.google.com -port 443 -showcerts` - View certificates from server
+
 
 # References
 * https://stackoverflow.com/questions/410616/increasing-the-maximum-number-of-tcp-ip-connections-in-linux/3923785#3923785
 * https://help.dyn.com/how-to-use-binds-dig-tool/
+
+* [cloudflare/cfssl](https://github.com/cloudflare/cfssl)
+* [traffic-analysis-of-an-ssl-slash-tls-session](http://blog.fourthbit.com/2014/12/23/traffic-analysis-of-an-ssl-slash-tls-session/)
