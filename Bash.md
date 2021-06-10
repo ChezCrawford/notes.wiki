@@ -42,5 +42,10 @@ grep -B 3 -A 2 foo README.txt
 grep -C 3 foo README.txt
 ```
 
+Multi-line secret (RSA key, GPG key, etc.) to environment variable
+```
+cat example.txt | base64 -w 0
+```
+
 # Useful Links
 * https://jvns.ca/blog/2017/03/26/bash-quirks/
