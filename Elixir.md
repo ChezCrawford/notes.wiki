@@ -12,14 +12,25 @@ Both nodes need to be using `name` or `sname`.
 ## In Anger
 Process Measurements
 * `heap_size` - size in words of the youngest heap generation of the process, also includes the stack.
-* `total_heap_size` - words of all heap fragments of the process, also includes the stack.
+* `total_heap_size` - words of all heap fragments of the process, also includes the stack and unreceived messages.
+* `memory` - Size in bytes of the process.  Includes call stack, heap, and internal structures.
 
-* "Memorys" (Observer CLI) - Size in bytes of the process.  Includes call stack, heap, and internal structures. total_heap_size, min_bin_vheap_size, min_heap_size, fullsweep_after, heap_size. 
+**Important**: 1 Word is 8 bytes on a 64-bit architecture (4 bytes for 32-bit).
 
 http://erlang.org/doc/man/erlang.html#process_info-2
 https://hexdocs.pm/observer_cli/
 
 * Make Erlang crash with a dump: `:erlang.halt('oops')`
+
+### Garbage Collector
+* Each process has a separate stack and heap that grow towards each other.
+* When they `meet` GC is triggered.
+* If not enough garbage is collected, the heap grows.
+* There is also a global "large object" space (RefC binaries).
+
+* A fullsweep is triggered when there is no more room on the old heap.
+
+* `fullsweep_after` - Maximum number of generational collections before forcing a fullsweep.
 
 ## Applications, Processes, etc.
 Start single application
