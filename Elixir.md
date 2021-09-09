@@ -3,6 +3,24 @@
 * Abort multi-line command without exiting: `#iex:break`
 * `:observer.start()`
 
+### Remote Connect
+* `iex --name app@127.0.0.1 -S mix phx.server`
+* `iex --name inspector@127.0.0.1 --remsh wds@127.0.0.1`
+
+Both nodes need to be using `name` or `sname`.
+
+## In Anger
+Process Measurements
+* `heap_size` - size in words of the youngest heap generation of the process, also includes the stack.
+* `total_heap_size` - words of all heap fragments of the process, also includes the stack.
+
+* "Memorys" (Observer CLI) - Size in bytes of the process.  Includes call stack, heap, and internal structures. total_heap_size, min_bin_vheap_size, min_heap_size, fullsweep_after, heap_size. 
+
+http://erlang.org/doc/man/erlang.html#process_info-2
+https://hexdocs.pm/observer_cli/
+
+* Make Erlang crash with a dump: `:erlang.halt('oops')`
+
 ## Applications, Processes, etc.
 Start single application
 ```elixir
