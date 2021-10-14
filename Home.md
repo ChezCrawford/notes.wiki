@@ -1,5 +1,8 @@
 Welcome to my notes.
 
+## Software Engineering
+* https://google.aip.dev/
+
 ## Misc
 
 
