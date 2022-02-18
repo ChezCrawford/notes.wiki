@@ -56,3 +56,4 @@ Each individual socket connection is given a file descriptor.
 * https://roll.urown.net/ca/index.html
 * https://caddyserver.com/docs/getting-started
 * https://github.com/ghostunnel/ghostunnel
+* https://jvns.ca/blog/2018/06/19/what-i-use-wireshark-for/
