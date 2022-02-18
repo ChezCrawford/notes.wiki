@@ -179,6 +179,8 @@ Later (60s), the upstream connection is closed:
 
 ## NGINX
 
-With `proxy_http_version 1.1`, an HTTP/1.0 downstream request responded to via HTTP/1.1. See https://serverfault.com/a/442978 for explanation. 
+* With `proxy_http_version 1.1`, an HTTP/1.0 downstream request responded to via HTTP/1.1. See https://serverfault.com/a/442978 for explanation. 
+
+* As-of `nginx:1.20.2`, doesn't accurately log `$sent_http_connection` (the `Connection` header sent back to the downstream). See: https://trac.nginx.org/nginx/ticket/1850
 
 
