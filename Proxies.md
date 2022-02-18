@@ -177,7 +177,7 @@ Later (60s), the upstream connection is closed:
 [2022-02-18 17:45:47.473][27][debug][pool] [source/common/conn_pool/conn_pool_base.cc:407] [C1] client disconnected, failure reason: 
 ```
 
-### NGINX
+## NGINX
 
 With `proxy_http_version 1.1`, an HTTP/1.0 downstream request responded to via HTTP/1.1. See https://serverfault.com/a/442978 for explanation. 
 
