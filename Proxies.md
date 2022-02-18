@@ -1,11 +1,3 @@
-
-## Log Format
-[Docs](https://www.envoyproxy.io/docs/envoy/latest/operations/cli#cmdoption-log-format)
-
-Default: `"[%Y-%m-%d %T.%e][%t][%l][%n] [%g:%#] %v"`
-
-`[Year-Month-Day ISO 8601 time.ms part] [Thread Id][Log Level][Logger name] [Source file:Source line] `
-
 ## General HTTP Notes
 
 * HTTP/1.0 defaults to short-lived connections. A TCP handshake happens before each HTTP request.
@@ -28,10 +20,19 @@ Default: `"[%Y-%m-%d %T.%e][%t][%l][%n] [%g:%#] %v"`
 
 https://datatracker.ietf.org/doc/html/rfc1945#section-7.2.2
 
+* Servers can "upgrade" a minor version of HTTP See: [rfc2616#section-3.1](https://www.rfc-editor.org/rfc/rfc2616#section-3.1) and [rfc2145#section-2.3](https://www.rfc-editor.org/rfc/rfc2145#section-2.3)
+
 
 **Links**
 * https://developer.mozilla.org/en-US/docs/Web/HTTP/Connection_management_in_HTTP_1.x
 
+## Envoy
+### Log Format
+[Docs](https://www.envoyproxy.io/docs/envoy/latest/operations/cli#cmdoption-log-format)
+
+Default: `"[%Y-%m-%d %T.%e][%t][%l][%n] [%g:%#] %v"`
+
+`[Year-Month-Day ISO 8601 time.ms part] [Thread Id][Log Level][Logger name] [Source file:Source line] `
 
 ### HTTP/1.0 Delayed Connection Close
 
@@ -175,5 +176,9 @@ Later (60s), the upstream connection is closed:
 [2022-02-18 17:45:47.473][27][debug][client] [source/common/http/codec_client.cc:107] [C1] disconnect. resetting 0 pending requests
 [2022-02-18 17:45:47.473][27][debug][pool] [source/common/conn_pool/conn_pool_base.cc:407] [C1] client disconnected, failure reason: 
 ```
+
+### NGINX
+
+With `proxy_http_version 1.1`, an HTTP/1.0 downstream request responded to via HTTP/1.1. See https://serverfault.com/a/442978 for explanation. 
 
 
