@@ -52,7 +52,7 @@ Each individual socket connection is given a file descriptor.
 
 * [cloudflare/cfssl](https://github.com/cloudflare/cfssl)
 * [traffic-analysis-of-an-ssl-slash-tls-session](http://blog.fourthbit.com/2014/12/23/traffic-analysis-of-an-ssl-slash-tls-session/)
-* [[What does it mean to listen on a port?](https://paulbutler.org/2022/what-does-it-mean-to-listen-on-a-port/)](https://paulbutler.org/2022/what-does-it-mean-to-listen-on-a-port/)
+* [What does it mean to listen on a port?](https://paulbutler.org/2022/what-does-it-mean-to-listen-on-a-port/)
 
 * https://roll.urown.net/ca/index.html
 * https://caddyserver.com/docs/getting-started
