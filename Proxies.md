@@ -22,6 +22,9 @@ https://datatracker.ietf.org/doc/html/rfc1945#section-7.2.2
 
 * Servers can "upgrade" a minor version of HTTP See: [rfc2616#section-3.1](https://www.rfc-editor.org/rfc/rfc2616#section-3.1) and [rfc2145#section-2.3](https://www.rfc-editor.org/rfc/rfc2145#section-2.3)
 
+## Types of Proxies
+* A _forward proxy_ sits in front of _clients_ and facilities communications with _servers_ (origins).
+* A _reverse proxy_ sits in front of _servers_ and facilities communications with _clients_.
 
 **Links**
 * https://developer.mozilla.org/en-US/docs/Web/HTTP/Connection_management_in_HTTP_1.x
@@ -183,4 +186,6 @@ Later (60s), the upstream connection is closed:
 
 * As-of `nginx:1.20.2`, doesn't accurately log `$sent_http_connection` (the `Connection` header sent back to the downstream). See: https://trac.nginx.org/nginx/ticket/1850
 
+## Resources
+* https://www.cloudflare.com/learning/cdn/glossary/reverse-proxy/
 
