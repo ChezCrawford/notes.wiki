@@ -10,6 +10,8 @@ main      23279 charlie   10u  IPv6 0x8a81a6f6173ad9cb      0t0  TCP *:3000 (LIS
 ```
 sudo tcpdump -evvA ‘tcp port 1433’
 ```
+## curl
+* `curl -v -I --max-time 6 https://www.google.com/` - Make a `HEAD` request with a maximum timeout.
 
 ## dig
 * `dig [hostname]` - Returns any A record found within the queried hostname’s zone.
@@ -58,3 +60,4 @@ Each individual socket connection is given a file descriptor.
 * https://caddyserver.com/docs/getting-started
 * https://github.com/ghostunnel/ghostunnel
 * https://jvns.ca/blog/2018/06/19/what-i-use-wireshark-for/
+* https://everything.curl.dev/
