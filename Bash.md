@@ -54,3 +54,4 @@ cat example.txt | base64 -w 0
 
 # Useful Links
 * https://jvns.ca/blog/2017/03/26/bash-quirks/
+* https://google.github.io/styleguide/shellguide.html
