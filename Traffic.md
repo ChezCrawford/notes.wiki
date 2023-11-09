@@ -28,8 +28,8 @@ Testing Techniques
 * Sustained, fixed load while removing fleet capacity
 
 Watch Outs
-* Do not pollute metrics with failed request latencies.
-* Take care with how load shedding interacts with autoscaling.
+* Do not pollute metrics with failed request latencies
+* Take care with how load shedding interacts with autoscaling
 
 Load Shedding Mechanisms
 * Prioritizing Requests - health checks are critical
@@ -38,3 +38,27 @@ Load Shedding Mechanisms
 * Watch out for queues - importance cannot be overstated
 * Protect in lower layers - set max_conns high and implement more accurate load shedding at lower layers
 * Protect in layers - want some layer to take on the request and log it before dropping
+
+### Amazon Builder's - Implementing Health Checks
+* Health checks are useful for making sure everything is working / mitigating single-server failures.
+* Trouble when health check fails for _non-critical_ reason and failure is correlated across servers.
+* Tension between these two things.
+
+Types of health checks
+* Liveness - is the service alive; basic connectivity
+* Local health - is the application likely to function; check local, non-shared resources
+* Dependency health - checks interaction between systems
+* Anomaly detection - is any server behaving differently than peers?
+
+Reacting safely
+* Fail open - when one server fails, remove it. When they all fail, allow all
+* Tend to:
+    * Use local health checks for fast-acting; active health checking
+    * Use centralized systems for careful reaction to deeper dependency checks
+* EXTREME CARE: When logic can quickly act on large numbers of servers
+
+* Health checks must be prioritized; services need to reserve resources
+* Techniques:
+    * Max conns at the downstreams, extra capacity on server for health
+    * Servers implement maximum concurrency enforcement
+
