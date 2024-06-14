@@ -30,7 +30,7 @@ Find Stuff
 ```
 find . -name "Dockerfile" -not -path "*/node_modules/*"
 
-grep -R --exclude-dir=node_modules 'some pattern' /path/to/search
+grep -R --exclude-dir=node_modules --include \*.js 'some pattern' /path/to/search
 ```
 
 Truncate file
