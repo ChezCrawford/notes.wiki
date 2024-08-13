@@ -74,7 +74,7 @@ System.out.println(
 * https://docs.oracle.com/javase/tutorial/essential/concurrency/forkjoin.html
 
 # JVM
-`-Xdebug -Xrunjdwp:transport=dt_socket,server=y,suspend=n,address=5005`
+`-agentlib:jdwp=transport=dt_socket,server=y,address=8000,suspend=n`
 
 ## Tools
 
