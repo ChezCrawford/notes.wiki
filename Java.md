@@ -138,6 +138,7 @@ Java class file disassembler.  Use commands such as `javap -c className` to view
 * Extract file from jar: `jar xf app.jar path/to/file`
 
 ## Reading
+* [How the JVM Locates Loads and Runs Libraries](https://blogs.oracle.com/javamagazine/post/how-the-jvm-locates-loads-and-runs-libraries)
 * [The Java Tutorials - Lambda Expressions](http://docs.oracle.com/javase/tutorial/java/javaOO/lambdaexpressions.html)
 * [NFJS - Really Learn Generics](https://nofluffjuststuff.com/magazine/2016/09/time_to_really_learn_generics_a_java_8_perspective)
 
