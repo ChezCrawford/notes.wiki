@@ -23,7 +23,13 @@ for i in {1..1000}; do curl -s http://localhost:3000 > /dev/null; done
 
 Run in parallel:
 ```
-seq 1 5 | xargs -I % -P5 curl http://example.com"
+seq 1 5 | xargs -I % -P5 curl "http://example.com"
+```
+
+Run once for each input:
+```
+echo "35 34 33" | xargs -I {} -n 1 gh pr close {} -d
+
 ```
 
 Find Stuff
