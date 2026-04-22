@@ -13,6 +13,8 @@ Reset a branch to the corresponding remote branch: `git reset --hard @{u}`
 
 Summary of changes: `git diff --stat <commit-ish> <commit-ish>`
 
+Check out a single file from another branch: `git restore --source main -- src/utils/foo.go`
+
 ## Tools
 
 * Manage multiple Git repositories: https://github.com/mixu/gr
