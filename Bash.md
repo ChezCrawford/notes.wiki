@@ -1,4 +1,4 @@
-## Output Redirection
+## Output Manipulation
 Redirect stdout to one file and stderr to another file:
 ```
 command > out 2>error
@@ -12,6 +12,11 @@ command >out 2>&1
 Redirect both to a file:
 ```
 command &> out
+```
+
+Start command output from the "beginning":
+```
+command | less
 ```
 
 ## Useful Snippets
